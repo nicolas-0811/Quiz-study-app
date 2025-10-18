@@ -1,0 +1,278 @@
+[
+  {
+    "id": 1,
+    "question": "What is the primary purpose of a research hypothesis?",
+    "options": [
+      "To confuse the reader",
+      "To provide a testable prediction about the relationship between variables",
+      "To summarize the results",
+      "To list the references"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 2,
+    "question": "Which of the following is a quantitative research method?",
+    "options": [
+      "Case study",
+      "Ethnography",
+      "Survey with numerical data",
+      "Phenomenology"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 3,
+    "question": "What does 'validity' refer to in research?",
+    "options": [
+      "The consistency of measurements",
+      "The accuracy of measurements in reflecting what they are intended to measure",
+      "The sample size",
+      "The research budget"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 4,
+    "question": "What is a null hypothesis?",
+    "options": [
+      "A hypothesis with no value",
+      "A statement that there is no relationship between variables",
+      "The alternative hypothesis",
+      "A hypothesis about nothing"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 5,
+    "question": "Which sampling method involves selecting every nth member from a population?",
+    "options": [
+      "Random sampling",
+      "Stratified sampling",
+      "Systematic sampling",
+      "Convenience sampling"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 6,
+    "question": "What is the difference between qualitative and quantitative research?",
+    "options": [
+      "Qualitative uses numbers, quantitative uses words",
+      "Qualitative explores meanings, quantitative measures numerical data",
+      "There is no difference",
+      "Qualitative is always better"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 7,
+    "question": "What does 'reliability' mean in research?",
+    "options": [
+      "The research is trustworthy",
+      "The consistency and repeatability of measurements",
+      "The research is published",
+      "The researcher is reliable"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 8,
+    "question": "What is a literature review?",
+    "options": [
+      "A summary of one article",
+      "A critical analysis of existing research on a topic",
+      "A list of books",
+      "A review of fiction literature"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 9,
+    "question": "What is the purpose of a control group in an experiment?",
+    "options": [
+      "To control the participants",
+      "To provide a baseline for comparison with the experimental group",
+      "To reduce costs",
+      "To make the experiment longer"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 10,
+    "question": "What is informed consent?",
+    "options": [
+      "Getting permission from the government",
+      "Participants agreeing to participate after being fully informed about the research",
+      "The researcher's agreement to conduct research",
+      "A legal document for funding"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 11,
+    "question": "What is a dependent variable?",
+    "options": [
+      "A variable that depends on the researcher",
+      "The variable that is measured or observed in response to changes",
+      "A variable that never changes",
+      "The independent variable"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 12,
+    "question": "What is an independent variable?",
+    "options": [
+      "A variable that is manipulated or changed by the researcher",
+      "A variable that depends on other variables",
+      "A variable that is ignored",
+      "The dependent variable"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 13,
+    "question": "What is the purpose of peer review in research?",
+    "options": [
+      "To make research take longer",
+      "To ensure quality and validity of research before publication",
+      "To copy other researchers' work",
+      "To reduce publication costs"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 14,
+    "question": "What is a research population?",
+    "options": [
+      "The number of researchers",
+      "The entire group that the research is about",
+      "The research team",
+      "The city where research is conducted"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 15,
+    "question": "What is a research sample?",
+    "options": [
+      "A free trial of research",
+      "A subset of the population selected for the study",
+      "A sample product",
+      "The entire population"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 16,
+    "question": "What is correlation in research?",
+    "options": [
+      "A relationship between two or more variables",
+      "The cause of an effect",
+      "Always indicates causation",
+      "A type of graph"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 17,
+    "question": "What does 'p-value' indicate in statistical testing?",
+    "options": [
+      "The probability that results occurred by chance",
+      "The power of the study",
+      "The population size",
+      "The percentage of participants"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 18,
+    "question": "What is a confounding variable?",
+    "options": [
+      "A variable that confuses the researcher",
+      "An external variable that affects the relationship between independent and dependent variables",
+      "The main variable of interest",
+      "A variable with no effect"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 19,
+    "question": "What is the purpose of randomization in experiments?",
+    "options": [
+      "To make the study random",
+      "To reduce bias and ensure groups are comparable",
+      "To confuse participants",
+      "To save time"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 20,
+    "question": "What is operational definition in research?",
+    "options": [
+      "Defining how to operate equipment",
+      "Defining variables in measurable terms",
+      "A surgical definition",
+      "A business definition"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 21,
+    "question": "What is a longitudinal study?",
+    "options": [
+      "A study conducted in a long building",
+      "Research conducted over an extended period to observe changes",
+      "A study about longitude",
+      "A one-time survey"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 22,
+    "question": "What is a cross-sectional study?",
+    "options": [
+      "A study of crossing streets",
+      "Research that examines data from a population at one point in time",
+      "A study over many years",
+      "A study about sections"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 23,
+    "question": "What is the Hawthorne effect?",
+    "options": [
+      "An effect named after a person",
+      "When participants change behavior because they know they're being observed",
+      "A statistical test",
+      "A type of research design"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 24,
+    "question": "What is triangulation in research?",
+    "options": [
+      "Using three researchers",
+      "Using multiple methods or data sources to increase validity",
+      "A geometric research method",
+      "Using triangular graphs"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 25,
+    "question": "What is an outlier in data?",
+    "options": [
+      "Data collected outdoors",
+      "A data point significantly different from other observations",
+      "The average data point",
+      "Missing data"
+    ],
+    "correctAnswer": 1
+  }
+]
+
