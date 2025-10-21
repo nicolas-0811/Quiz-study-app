@@ -24,7 +24,7 @@ function App() {
       setResults(null)
     } catch (error) {
       console.error('Error generating quiz:', error)
-      alert('Failed to generate quiz. Make sure the backend server is running.')
+      alert('No se pudo generar el cuestionario. Asegúrate de que el servidor backend esté funcionando.')
     } finally {
       setLoading(false)
     }
@@ -69,7 +69,7 @@ function App() {
       setShowResults(true)
     } catch (error) {
       console.error('Error submitting quiz:', error)
-      alert('Failed to submit quiz.')
+      alert('No se pudo enviar el cuestionario.')
     }
   }
 
@@ -84,7 +84,7 @@ function App() {
   if (loading) {
     return (
       <div className="app">
-        <div className="loading">Generating quiz...</div>
+        <div className="loading">Generando cuestionario...</div>
       </div>
     )
   }
@@ -93,16 +93,16 @@ function App() {
     return (
       <div className="app">
         <div className="results-container">
-          <h1>Quiz Results</h1>
+          <h1>Resultados del Cuestionario</h1>
           <div className="score-card">
             <div className="score-large">{results.percentage}%</div>
             <div className="score-text">
-              You got {results.score} out of {results.total} questions correct!
+              ¡Obtuviste {results.score} de {results.total} preguntas correctas!
             </div>
           </div>
           
           <div className="results-details">
-            <h2>Question Review</h2>
+            <h2>Revisión de Preguntas</h2>
             {quiz.map((q, index) => {
               const result = results.results[index]
               const isCorrect = result.isCorrect
@@ -112,9 +112,9 @@ function App() {
               return (
                 <div key={q.id} className="result-item">
                   <div className="result-header">
-                    <span className="question-number">Question {index + 1}</span>
+                    <span className="question-number">Pregunta {index + 1}</span>
                     <span className={`result-badge ${isCorrect ? 'correct' : 'incorrect'}`}>
-                      {isCorrect ? '✓ Correct' : '✗ Incorrect'}
+                      {isCorrect ? '✓ Correcta' : '✗ Incorrecta'}
                     </span>
                   </div>
                   <p className="question-text">{q.question}</p>
@@ -154,7 +154,7 @@ function App() {
                   </div>
                   
                   {userAnswer === -1 && (
-                    <p className="not-answered">⚠ You did not answer this question</p>
+                    <p className="not-answered">⚠ No respondiste esta pregunta</p>
                   )}
                 </div>
               )
@@ -162,7 +162,7 @@ function App() {
           </div>
           
           <button className="button button-primary" onClick={resetQuiz}>
-            Generate New Quiz
+            Generar Nuevo Cuestionario
           </button>
         </div>
       </div>
@@ -173,34 +173,28 @@ function App() {
     return (
       <div className="app">
         <div className="welcome-container">
-          <h1>📚 Quiz Study App</h1>
-          <p className="subtitle">Test your knowledge with randomly generated quizzes!</p>
+          <h1>📚 Aplicación de Cuestionarios</h1>
+          <p className="subtitle">¡Pon a prueba tus conocimientos con cuestionarios generados aleatoriamente!</p>
           
           <div className="quiz-setup">
-            <h2>Select Quiz Size</h2>
+            <h2>Selecciona el Tamaño del Cuestionario</h2>
             <div className="size-options">
               <button
                 className={`size-button ${quizSize === 5 ? 'active' : ''}`}
                 onClick={() => setQuizSize(5)}
               >
-                5 Questions
+                5 Preguntas
               </button>
               <button
                 className={`size-button ${quizSize === 10 ? 'active' : ''}`}
                 onClick={() => setQuizSize(10)}
               >
-                10 Questions
-              </button>
-              <button
-                className={`size-button ${quizSize === 20 ? 'active' : ''}`}
-                onClick={() => setQuizSize(20)}
-              >
-                20 Questions
+                10 Preguntas
               </button>
             </div>
             
             <button className="button button-primary button-large" onClick={generateQuiz}>
-              Generate Quiz
+              Generar Cuestionario
             </button>
           </div>
         </div>
@@ -216,9 +210,9 @@ function App() {
     <div className="app">
       <div className="quiz-container">
         <div className="quiz-header">
-          <h1>Quiz in Progress</h1>
+          <h1>Cuestionario en Progreso</h1>
           <div className="progress-info">
-            Question {currentQuestion + 1} of {quiz.length} | Answered: {answeredCount}/{quiz.length}
+            Pregunta {currentQuestion + 1} de {quiz.length} | Respondidas: {answeredCount}/{quiz.length}
           </div>
           <div className="progress-bar">
             <div className="progress-fill" style={{ width: `${progress}%` }}></div>
@@ -248,7 +242,7 @@ function App() {
             onClick={handlePrevious}
             disabled={currentQuestion === 0}
           >
-            ← Previous
+            ← Anterior
           </button>
           
           {currentQuestion === quiz.length - 1 ? (
@@ -256,20 +250,20 @@ function App() {
               className="button button-primary"
               onClick={submitQuiz}
             >
-              Submit Quiz
+              Enviar Cuestionario
             </button>
           ) : (
             <button
               className="button button-primary"
               onClick={handleNext}
             >
-              Next →
+              Siguiente →
             </button>
           )}
         </div>
 
         <button className="button button-text" onClick={resetQuiz}>
-          Cancel Quiz
+          Cancelar Cuestionario
         </button>
       </div>
     </div>

@@ -7,7 +7,7 @@ const PORT = process.env.PORT || 3001;
 
 // CORS configuration - allows requests from your frontend
 const corsOptions = {
-  origin: process.env.FRONTEND_URL || 'http://localhost:5173',
+  origin: process.env.FRONTEND_URL || ['http://localhost:3000', 'http://localhost:5173'],
   credentials: true
 };
 
@@ -23,8 +23,8 @@ app.get('/api/questions', (req, res) => {
 app.get('/api/quiz/:count', (req, res) => {
   const count = parseInt(req.params.count);
   
-  if (![5, 10, 20].includes(count)) {
-    return res.status(400).json({ error: 'Quiz count must be 5, 10, or 20' });
+  if (![5, 10].includes(count)) {
+    return res.status(400).json({ error: 'Quiz count must be 5 or 10' });
   }
   
   if (count > questionsBank.length) {
