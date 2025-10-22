@@ -67,6 +67,27 @@ h1 {
   margin-bottom: 20px;
 }
 
+.name-input {
+  width: 100%;
+  max-width: 500px;
+  padding: 15px 20px;
+  font-size: 1.1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.name-input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.name-input::placeholder {
+  color: #cbd5e0;
+}
+
 .size-options {
   display: flex;
   gap: 15px;
@@ -261,6 +282,22 @@ h1 {
 /* Results */
 .results-container h1 {
   margin-bottom: 30px;
+}
+
+.student-name-display {
+  text-align: center;
+  font-size: 1.3rem;
+  color: #4a5568;
+  padding: 15px;
+  background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+  border-radius: 10px;
+  margin-bottom: 25px;
+  border: 2px solid #e2e8f0;
+}
+
+.student-name-display strong {
+  color: #667eea;
+  margin-right: 8px;
 }
 
 .score-card {

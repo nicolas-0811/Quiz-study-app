@@ -9,10 +9,16 @@ function App() {
   const [showResults, setShowResults] = useState(false)
   const [results, setResults] = useState(null)
   const [loading, setLoading] = useState(false)
+  const [studentName, setStudentName] = useState('')
 
   const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001'
 
   const generateQuiz = async () => {
+    if (!studentName.trim()) {
+      alert('Por favor, ingresa tu nombre antes de comenzar el cuestionario.')
+      return
+    }
+    
     setLoading(true)
     try {
       const response = await fetch(`${API_URL}/api/quiz/${quizSize}`)
@@ -79,6 +85,7 @@ function App() {
     setSelectedAnswers({})
     setShowResults(false)
     setResults(null)
+    setStudentName('')
   }
 
   if (loading) {
@@ -94,6 +101,9 @@ function App() {
       <div className="app">
         <div className="results-container">
           <h1>Resultados del Cuestionario</h1>
+          <div className="student-name-display">
+            <strong>Estudiante:</strong> {studentName}
+          </div>
           <div className="score-card">
             <div className="score-large">{results.percentage}%</div>
             <div className="score-text">
@@ -177,6 +187,16 @@ function App() {
           <p className="subtitle">¡Pon a prueba tus conocimientos con cuestionarios generados aleatoriamente!</p>
           
           <div className="quiz-setup">
+            <h2>Ingresa tu Nombre</h2>
+            <input
+              type="text"
+              className="name-input"
+              placeholder="Escribe tu nombre aquí..."
+              value={studentName}
+              onChange={(e) => setStudentName(e.target.value)}
+              maxLength={50}
+            />
+            
             <h2>Selecciona el Tamaño del Cuestionario</h2>
             <div className="size-options">
               <button

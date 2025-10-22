@@ -12,12 +12,12 @@
   },
   {
     "id": 2,
-    "question": "¿En qué año se lanzó Google Scholar en versión Beta?",
+    "question": "Según lo explicado, ¿cuál de las siguientes afirmaciones refleja mejor una diferencia entre ScienceDirect y The Lens?",
     "options": [
-      "1998",
-      "2004",
-      "2010",
-      "2015"
+      "ScienceDirect ofrece acceso gratuito y código abierto, mientras que The Lens requiere suscripción de pago",
+      "The Lens combina patentes y publicaciones académicas, mientras que ScienceDirect se enfoca en artículos y libros científicos revisados por pares",
+      "Ambas plataformas son creadas por Elsevier y se especializan en medicina y biología",
+      "ScienceDirect permite analizar secuencias biológicas en patentes, mientras que The Lens solo ofrece textos completos"
     ],
     "correctAnswer": 1
   },
